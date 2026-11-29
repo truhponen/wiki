@@ -3,6 +3,8 @@ title: 'Add new room'
 date: '19:44 29-11-2026'
 ---
 
+Adding new room to home automation requires several different configuration and changes to automations.
+
 ### Configurations
 * Add input boolean "Away" (UI)
 * Add input boolean "Musiccast sammutus"
