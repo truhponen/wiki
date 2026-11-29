@@ -4,13 +4,13 @@ date: '19:44 29-11-2026'
 ---
 
 ### Configurations
-* Add binary sensor "Triggered" (only config file)
-* Add binary sersor "Valoautomatiikka enabled
 * Add input boolean "Away" (UI)
 * Add input boolean "Musiccast sammutus"
 * Add input number "Aamuvalaistus pituus"
-* Add sensor  "Hämärrys ... aika"
-* Add sensor  "Herätys ... aika"
+* Add binary sensor "Herätys ... triggered" (only config file)
+* Add binary sersor "Valoautomatiikka ... enabled (only config file)
+* Add sensor  "Hämärrys ... aika" (only config file)
+* Add sensor  "Herätys ... aika" (only config file)
 
 ### Automations
 
