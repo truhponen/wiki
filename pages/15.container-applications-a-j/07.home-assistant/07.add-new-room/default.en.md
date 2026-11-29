@@ -6,13 +6,15 @@ date: '19:44 29-11-2026'
 Adding new room to home automation requires several different configuration and changes to automations.
 
 ### Configurations
-* Add input boolean "Away" (UI)
-* Add input boolean "Musiccast sammutus"
-* Add input number "Aamuvalaistus pituus"
-* Add binary sensor "Herätys ... triggered" (only config file)
-* Add binary sersor "Valoautomatiikka ... enabled (only config file)
-* Add sensor  "Hämärrys ... aika" (only config file)
-* Add sensor  "Herätys ... aika" (only config file)
+* Add input boolean "Away" (Helper)
+* Add input boolean "Musiccast sammutus" (Helper)
+* Add input number "Aamuvalaistus pituus" (Helper)
+* Add binary sensor "Herätys ... triggered" (template.yaml)
+* Add binary sersor "Valoautomatiikka ... enabled (template.yaml)
+* Add sensor  "Hämärrys ... aika" (template.yaml)
+* Add sensor  "Herätys ... aika" (template.yaml)
+* Add "customize" timestamp for hämärrrys (configuration.yaml)
+* Add "customize" timestamp for herätys (configuration.yaml)
 
 ### Automations
 
